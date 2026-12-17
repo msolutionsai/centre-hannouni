@@ -9,28 +9,29 @@ const R2_BASE =
   "https://pub-d3c23de249e5498eab4f6104d29b82ab.r2.dev/Centre%20Hannouni/Caroussel%20centre%20Hannouni";
 
 const galleryImages = [
+  // Ordre voulu : le parcours d'un patient, de la porte d'entrée au plateau technique.
   {
-    src: `${R2_BASE}/Plateau%20technique%20%C2%B7%20Bloc%20ope%CC%81ratoire.png?v=2`,
-    alt: "Plateau technique · Bloc opératoire",
+    src: `${R2_BASE}/entree-du-centre.webp`,
+    alt: "Entrée du centre",
   },
   {
-    src: `${R2_BASE}/Espace%20consultation.png`,
+    src: `${R2_BASE}/accueil.webp`,
+    alt: "Accueil",
+  },
+  {
+    src: `${R2_BASE}/salon-attente.webp`,
+    alt: "Salon d’attente",
+  },
+  {
+    src: `${R2_BASE}/espace-consultation.webp`,
     alt: "Espace consultation",
   },
   {
-    src: `${R2_BASE}/E%CC%81quipements%20me%CC%81dicaux.png?v=2`,
-    alt: "Équipements médicaux",
+    src: `${R2_BASE}/salle-de-soins.webp`,
+    alt: "Salle de soins",
   },
   {
-    src: `${R2_BASE}/Salon%20d%E2%80%99accueil.png?v=2`,
-    alt: "Salon d’accueil",
-  },
-  {
-    src: `${R2_BASE}/Suite%20post-ope%CC%81ratoire.png`,
-    alt: "Suite post-opératoire",
-  },
-  {
-    src: `${R2_BASE}/De%CC%81tail%20%C2%B7%20Lumie%CC%80re%20sur%20instruments.png`,
+    src: `${R2_BASE}/detail-instruments.webp`,
     alt: "Détail · Lumière sur instruments",
   },
 ];
