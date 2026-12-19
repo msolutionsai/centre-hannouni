@@ -232,6 +232,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             gtag('config', 'AW-18450715782', { allow_ad_personalization_signals: false });
           `}
         </Script>
+
+        {/*
+          Umami, self-hosted on Msolutions' own server. It sets no cookie and
+          stores no identifier, which is why this site needs no consent banner.
+          Detailed data is purged after six months on the server (CNDP
+          deliberation D-939-2025).
+
+          `data-domains` keeps preview and staging deployments out of the
+          figures: only the live domains are counted.
+
+          Feeds the centre's dashboard at statswebsite.msolutions-ai.com.
+          Declared in the privacy policy ("Cookies et traceurs") alongside the
+          Google Ads tag.
+        */}
+        <Script
+          src="https://umami.meksolutionsai.shop/script.js"
+          data-website-id="879ec0fb-cbb1-47cf-91c3-c39648aebc71"
+          data-domains="centrehannouni.com,www.centrehannouni.com"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

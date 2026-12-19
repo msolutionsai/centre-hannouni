@@ -99,16 +99,28 @@ export default function PolitiqueConfidentialite() {
           Votre nom, votre numéro de téléphone, le motif de votre demande et la date
           souhaitée ne sont transmis à personne d&apos;autre que le centre.
         </strong>{" "}
-        Aucune autre mesure d&apos;audience, aucun bouton de réseau social et aucun
-        profilage publicitaire ne sont présents sur ce site.
+        Aucun bouton de réseau social et aucun profilage publicitaire ne sont présents
+        sur ce site.
       </p>
       <p>
-        Pour vous y opposer, bloquez la balise Google depuis les réglages de votre
-        navigateur ou au moyen d&apos;une extension dédiée : ni le cookie ni l&apos;empreinte
-        ne sont alors transmis. Le site, le formulaire de prise de rendez-vous et les liens
-        téléphoniques continuent de fonctionner normalement. Vous pouvez également nous
-        écrire à <a href={`mailto:${clinic.email}`}>{clinic.email}</a> pour exercer les
-        droits décrits plus bas.
+        Nous mesurons par ailleurs la fréquentation du site avec <strong>Umami</strong>,
+        un outil installé sur le serveur de notre prestataire technique, en France.
+        Il <strong>ne dépose aucun cookie</strong> et ne crée aucun identifiant qui
+        permettrait de vous reconnaître d&apos;une visite à l&apos;autre : il compte les
+        pages consultées, le type d&apos;appareil, le pays et le site qui vous a amené
+        jusqu&apos;à nous. Ces mesures ne sont jamais rapprochées de votre demande de
+        rendez-vous, ne sont transmises à aucun tiers et ne servent à aucune publicité.
+        Le détail est effacé au bout de six mois ; seuls des totaux mensuels, qui ne
+        se rapportent à personne, sont conservés douze mois.
+      </p>
+      <p>
+        Pour vous opposer à l&apos;une ou l&apos;autre de ces mesures, bloquez-les depuis
+        les réglages de votre navigateur ou au moyen d&apos;une extension dédiée : ni le
+        cookie, ni l&apos;empreinte, ni le comptage des visites ne sont alors transmis. Le
+        site, le formulaire de prise de rendez-vous et les liens téléphoniques continuent
+        de fonctionner normalement. Vous pouvez également nous écrire à{" "}
+        <a href={`mailto:${clinic.email}`}>{clinic.email}</a> pour exercer les droits
+        décrits plus bas.
       </p>
 
       <h2>Destinataires et sous-traitants</h2>
@@ -117,8 +129,9 @@ export default function PolitiqueConfidentialite() {
         Hannouni. Elles peuvent être traitées, pour notre compte et selon nos instructions,
         par des prestataires techniques (hébergement du site, automatisation sécurisée de
         la prise de rendez-vous, mesure de nos campagnes publicitaires). Le site étant
-        hébergé par Vercel Inc. (États-Unis), un transfert de données en dehors du Maroc
-        peut intervenir ; ce transfert est encadré par des garanties appropriées.
+        hébergé par Vercel Inc. (États-Unis) et la mesure de fréquentation par un serveur
+        situé en France, un transfert de données en dehors du Maroc peut intervenir ; ce
+        transfert est encadré par des garanties appropriées.
       </p>
 
       <h2>Durée de conservation</h2>
