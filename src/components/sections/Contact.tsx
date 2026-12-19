@@ -483,7 +483,6 @@ export function Contact() {
                         className="btn btn-primary"
                       >
                         Nouvelle demande
-                        <Arrow size={14} />
                       </button>
                     </div>
                   </div>
@@ -646,7 +645,6 @@ export function Contact() {
                           className="btn btn-primary disabled:opacity-40 disabled:cursor-not-allowed"
                         >
                           {status === "sending" ? "Envoi en cours…" : "Envoyer ma demande"}
-                          <Arrow size={14} />
                         </button>
                       )}
                     </div>

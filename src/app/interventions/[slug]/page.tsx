@@ -6,7 +6,7 @@ import { Nav } from "@/components/sections/Nav";
 import { Footer } from "@/components/sections/Footer";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitHeading } from "@/components/ui/SplitHeading";
-import { Arrow, Check } from "@/components/ui/Icons";
+import { Check } from "@/components/ui/Icons";
 import { BeforeAfterSlider } from "@/components/ui/BeforeAfterSlider";
 import { BackToInterventions } from "@/components/ui/BackToInterventions";
 import { InterventionFaq } from "@/components/sections/InterventionFaq";
@@ -194,7 +194,6 @@ export default async function InterventionPage({
               <Reveal delay={0.35} className="mt-10 hidden md:block">
                 <Link href="/#rendez-vous" className="btn btn-primary">
                   Prendre rendez-vous
-                  <Arrow size={14} />
                 </Link>
               </Reveal>
             </div>
@@ -426,9 +425,6 @@ export default async function InterventionPage({
                       <h3 className="font-display text-[22px] leading-[1.15] tracking-[-0.015em] text-[var(--color-ink)]">
                         {r.cardName ?? r.name}
                       </h3>
-                      <span className="mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[var(--color-line)] text-[var(--color-ink)] group-hover:bg-[var(--color-ink)] group-hover:text-[var(--color-ivory)] group-hover:border-[var(--color-ink)] transition-all">
-                        <Arrow size={12} />
-                      </span>
                     </div>
                     <p className="mt-3 font-display text-[clamp(0.98rem,1.1vw,1.1rem)] font-light leading-[1.5] tracking-[-0.005em] text-[var(--color-ink-soft)]">
                       {r.teaser}
@@ -463,7 +459,6 @@ export default async function InterventionPage({
           <Reveal delay={0.24} className="mt-10 flex items-center justify-center gap-4">
             <Link href="/#rendez-vous" className="btn btn-light">
               Prendre rendez-vous
-              <Arrow size={14} />
             </Link>
           </Reveal>
         </div>

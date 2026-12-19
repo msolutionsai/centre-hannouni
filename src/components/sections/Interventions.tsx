@@ -6,7 +6,6 @@ import { motion, useReducedMotion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitHeading } from "@/components/ui/SplitHeading";
-import { Arrow } from "@/components/ui/Icons";
 import { interventionDetails } from "@/lib/interventions";
 
 const AUTOPLAY_MS = 5500;
@@ -313,7 +312,6 @@ export function Interventions() {
                           >
                             <span className="h-px w-6 bg-[var(--color-cognac-soft)]" />
                             Découvrir
-                            <Arrow size={11} />
                           </div>
                         </div>
                       </div>
@@ -383,7 +381,6 @@ export function Interventions() {
           </p>
           <a href="#rendez-vous" className="btn btn-primary">
             Demander une consultation
-            <Arrow size={14} />
           </a>
         </Reveal>
       </div>

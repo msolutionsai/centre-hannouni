@@ -2,7 +2,6 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { useRef } from "react";
-import { Arrow } from "@/components/ui/Icons";
 import { KineticText } from "@/components/ui/KineticText";
 
 export function Hero() {
@@ -183,13 +182,6 @@ export function Hero() {
           >
             <a href="#rendez-vous" className="btn btn-primary group">
               Prendre rendez-vous
-              <motion.span
-                className="inline-flex"
-                whileHover={{ x: 3 }}
-                transition={{ type: "spring", stiffness: 300, damping: 20 }}
-              >
-                <Arrow size={14} />
-              </motion.span>
             </a>
           </motion.div>
         </div>

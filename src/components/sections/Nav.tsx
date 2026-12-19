@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { nav, clinic } from "@/lib/content";
-import { Arrow, Monogram, Phone } from "@/components/ui/Icons";
+import { Monogram, Phone } from "@/components/ui/Icons";
 import { cn } from "@/lib/cn";
 
 export function Nav() {
@@ -82,7 +82,6 @@ export function Nav() {
             </a>
             <a href="/#rendez-vous" className="btn btn-primary hidden sm:inline-flex">
               Prendre rendez-vous
-              <Arrow size={14} />
             </a>
             <button
               type="button"

@@ -6,7 +6,7 @@ import { Nav } from "@/components/sections/Nav";
 import { Footer } from "@/components/sections/Footer";
 import { Reveal } from "@/components/ui/Reveal";
 import { InterventionFaq } from "@/components/sections/InterventionFaq";
-import { Arrow, Check, Star, Phone } from "@/components/ui/Icons";
+import { Check, Star, Phone } from "@/components/ui/Icons";
 import { getInterventionBySlug } from "@/lib/interventions";
 import { clinic, whyUs, testimonials } from "@/lib/content";
 
@@ -189,7 +189,6 @@ export default function ChirurgieEsthetiqueMarrakech() {
           <Reveal delay={0.3} className="mt-10 flex flex-wrap items-center gap-4">
             <Link href="/#rendez-vous" className="btn btn-primary">
               Prendre rendez-vous
-              <Arrow size={14} />
             </Link>
             <a href={`tel:${clinic.phoneE164}`} className="btn btn-ghost">
               <Phone size={14} />
@@ -299,9 +298,6 @@ export default function ChirurgieEsthetiqueMarrakech() {
                             <h4 className="font-display text-[21px] leading-[1.15] tracking-[-0.015em] text-[var(--color-ink)]">
                               {i.cardName ?? i.name}
                             </h4>
-                            <span className="mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[var(--color-line)] text-[var(--color-ink)] group-hover:bg-[var(--color-ink)] group-hover:text-[var(--color-ivory)] group-hover:border-[var(--color-ink)] transition-all">
-                              <Arrow size={12} />
-                            </span>
                           </div>
                           <p className="mt-3 font-display text-[clamp(0.98rem,1.1vw,1.08rem)] font-light leading-[1.5] tracking-[-0.005em] text-[var(--color-ink-soft)]">
                             {i.teaser}
@@ -371,7 +367,6 @@ export default function ChirurgieEsthetiqueMarrakech() {
               </p>
               <Link href="/#rendez-vous" className="btn btn-primary mt-8">
                 Demander un devis en consultation
-                <Arrow size={14} />
               </Link>
             </Reveal>
           </div>
@@ -424,7 +419,6 @@ export default function ChirurgieEsthetiqueMarrakech() {
               className="link-lux mt-12 inline-flex items-center gap-2 text-[12px] uppercase tracking-[0.22em] text-[var(--color-ink)]"
             >
               Voir tous les avis sur Google
-              <Arrow size={12} />
             </a>
           </Reveal>
         </div>
@@ -471,7 +465,6 @@ export default function ChirurgieEsthetiqueMarrakech() {
           <Reveal delay={0.24} className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <Link href="/#rendez-vous" className="btn btn-light">
               Prendre rendez-vous
-              <Arrow size={14} />
             </Link>
             <a href={`tel:${clinic.phoneE164}`} className="btn btn-ghost !text-[var(--color-ivory)] !border-white/30">
               <Phone size={14} />
