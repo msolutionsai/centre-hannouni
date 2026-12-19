@@ -9,11 +9,7 @@ const R2_BASE =
   "https://pub-d3c23de249e5498eab4f6104d29b82ab.r2.dev/Centre%20Hannouni/Caroussel%20centre%20Hannouni";
 
 const galleryImages = [
-  // Ordre voulu : le parcours d'un patient, de la porte d'entrée au plateau technique.
-  {
-    src: `${R2_BASE}/entree-du-centre.webp`,
-    alt: "Entrée du centre",
-  },
+  // Ordre voulu : le parcours d'un patient, de l'accueil au plateau technique.
   {
     src: `${R2_BASE}/accueil.webp`,
     alt: "Accueil",
