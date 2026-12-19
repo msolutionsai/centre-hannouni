@@ -114,3 +114,36 @@ export const Monogram = ({ className, size = 36 }: Props) => (
     />
   </svg>
 );
+
+// Brand marks for the two routing services offered in the footer. Kept in their
+// own colours — a monochrome pin reads as decoration, the brand colour tells the
+// patient which app will open.
+export const MapsPin = ({ className, size = 20 }: Props) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+    <path
+      d="M12 2.6c-3.6 0-6.5 2.9-6.5 6.5 0 4.8 6.5 12.3 6.5 12.3s6.5-7.5 6.5-12.3c0-3.6-2.9-6.5-6.5-6.5z"
+      fill="#EA4335"
+    />
+    <path d="M12 2.6c-2.3 0-4.3 1.2-5.5 3l6.2 5.2 4.9-2.9A6.5 6.5 0 0 0 12 2.6z" fill="#FBBC04" />
+    <path d="M6.5 5.6A6.47 6.47 0 0 0 5.5 9.1c0 1.6.7 3.4 1.7 5.1l5-5.4-5.7-3.2z" fill="#4285F4" />
+    <path d="M7.2 14.2c1.4 2.4 3.3 4.7 4.1 5.6l4.3-8.6-8.4 3z" fill="#34A853" />
+    <circle cx="12" cy="9.1" r="2.4" fill="#fff" />
+  </svg>
+);
+
+export const WazeMark = ({ className, size = 20 }: Props) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
+    <path
+      d="M12 3.1c4.5 0 8.1 3.1 8.1 7 0 1.9-.9 3.7-2.3 5 .1.7.5 1.6 1.3 2.3-1.4.1-2.6-.4-3.3-.9-1.2.4-2.5.6-3.8.6-4.5 0-8.1-3.1-8.1-7s3.6-7 8.1-7z"
+      fill="#33CCFF"
+    />
+    <circle cx="9.7" cy="9.3" r="1.05" fill="#fff" />
+    <circle cx="14.3" cy="9.3" r="1.05" fill="#fff" />
+    <path
+      d="M9.4 12.1c.6.9 1.5 1.4 2.6 1.4s2-.5 2.6-1.4"
+      stroke="#fff"
+      strokeWidth="1.3"
+      strokeLinecap="round"
+    />
+  </svg>
+);

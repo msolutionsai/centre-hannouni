@@ -2,6 +2,7 @@
 
 import { clinic, nav } from "@/lib/content";
 import Image from "next/image";
+import { MapsPin, WazeMark } from "@/components/ui/Icons";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -34,7 +35,7 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="col-span-6 md:col-span-3">
+          <div className="col-span-12 md:col-span-3">
             <div className="eyebrow !text-[var(--color-cognac-soft)] mb-5">Navigation</div>
             <ul className="space-y-3">
               {nav.map((n) => (
@@ -58,7 +59,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div className="col-span-6 md:col-span-4">
+          <div className="col-span-12 md:col-span-4">
             <div className="eyebrow !text-[var(--color-cognac-soft)] mb-5">Le centre</div>
             <address className="not-italic text-[14px] leading-[1.75] text-[var(--color-ivory)]/85">
               {clinic.address.line1}
@@ -74,14 +75,38 @@ export function Footer() {
               <a href={`mailto:${clinic.email}`} className="link-lux w-fit">
                 {clinic.email}
               </a>
-              <a
-                href={`https://www.google.com/maps/search/?api=1&query=${clinic.mapsQuery}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="link-lux w-fit text-[var(--color-cognac-soft)]"
-              >
-                Itinéraire Google Maps
-              </a>
+              <div className="mt-3 flex flex-wrap gap-2.5 max-w-[340px]">
+                {[
+                  {
+                    nom: "Google Maps",
+                    href: `https://www.google.com/maps/search/?api=1&query=${clinic.mapsQuery}`,
+                    icone: <MapsPin size={21} />,
+                  },
+                  {
+                    nom: "Waze",
+                    href: `https://waze.com/ul?ll=${clinic.coords.lat},${clinic.coords.lng}&navigate=yes`,
+                    icone: <WazeMark size={21} />,
+                  },
+                ].map((itineraire) => (
+                  <a
+                    key={itineraire.nom}
+                    href={itineraire.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex flex-1 basis-[140px] items-center gap-2.5 border border-[var(--color-ivory)]/15 px-3.5 py-2.5 transition-colors hover:border-[var(--color-cognac-soft)]/55 hover:bg-[var(--color-ivory)]/[0.04]"
+                  >
+                    {itineraire.icone}
+                    <span className="flex flex-col gap-0.5 leading-none">
+                      <span className="text-[13px] text-[var(--color-ivory)]/90">
+                        {itineraire.nom}
+                      </span>
+                      <span className="text-[9px] uppercase tracking-[0.18em] text-[var(--color-ivory)]/45">
+                        Itinéraire
+                      </span>
+                    </span>
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         </div>

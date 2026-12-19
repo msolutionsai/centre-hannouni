@@ -38,6 +38,9 @@ export const clinic = {
     { day: "Dimanche", hours: "Sur rendez-vous" },
   ],
   mapsQuery: "Dr+Hannouni+Youssef+Marrakech+Gueliz",
+  // Exact coordinates of the entrance, used for the Waze link: many patients
+  // prefer Waze locally, and a point beats a name search for routing accuracy.
+  coords: { lat: 31.6325077, lng: -8.0150143 },
   // Google Business Profile — used for the canonical sameAs link in JSON-LD
   // and the "Voir les avis Google" link in the testimonials section.
   googleBusinessUrl:
